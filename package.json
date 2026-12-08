@@ -2,7 +2,9 @@
   "name": "oof-i-made-a-typo",
   "version": "1.0.0",
   "description": "",
-  "bin": { "oof-i-made-a-typo": "index.js" },
+  "bin": {
+    "oof-i-made-a-typo": "index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -11,9 +13,12 @@
   "devEngines": {
     "packageManager": {
       "name": "npm",
-      "version": ">=11.17.0",
+      "version": ">=12.2.1",
       "onFail": "error"
     }
   },
+  "files": [
+    "index.js"
+  ],
   "allowScripts": {}
 }
